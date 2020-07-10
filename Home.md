@@ -1,2 +1,2 @@
-### Turn off capslock  
-SetCapsLockState, AlwaysOff  
+Turn off capslock  
+`SetCapsLockState, AlwaysOff`  
